@@ -1,0 +1,105 @@
+name: Bug report / 问题反馈
+description: The keyboard or the app misbehaved. 键盘或 App 表现异常。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports on this repository are for the shipping product. The app source stays private; please describe what you saw.
+
+        在这里反馈的是已安装的产品。应用源码不公开，请描述你看到的现象。
+
+        Leave out passwords, API keys, and private text you typed.
+
+        请不要写下密码、API Key，以及你输入过的私人文字。
+
+        How to enable the keyboard, and answers to common questions: https://suiwo.asyncotter.com/support.html
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / 发生了什么
+      description: What you did, and what the keyboard or the app did. 你做了什么，键盘或 App 实际怎样。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected / 你期望的结果
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: iPhone model / 手机型号
+      placeholder: iPhone Duo
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version / iOS 版本
+      placeholder: "18.2"
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Suiwo version / 随握输入法版本
+      description: Shown at the bottom of the app home screen. 在 App 首页底部。
+    validations:
+      required: true
+  - type: input
+    id: host-app
+    attributes:
+      label: App you were typing in / 出问题时所在的 App
+      placeholder: Messages, Safari, …
+  - type: dropdown
+    id: method
+    attributes:
+      label: Input method / 输入方式
+      options:
+        - 26-key Pinyin / 26 键拼音
+        - 9-key Pinyin / 九宫格拼音
+        - Handwriting / 手写
+        - Wubi 86 / 五笔 86
+        - Not sure / 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: grip
+    attributes:
+      label: Fold and grip / 折叠与握持
+      options:
+        - Closed, both hands / 合上，双手
+        - Closed, one hand / 合上，单手
+        - Open / 展开
+        - Not sure / 不确定
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Pinyin engine, if you use 26-key Pinyin / 若用 26 键拼音，引擎是
+      options:
+        - Suiwo's own engine / 随握自己的引擎
+        - Rime
+        - Not applicable / 不适用
+        - Not sure / 不确定
+  - type: dropdown
+    id: full-access
+    attributes:
+      label: Allow Full Access / 允许完全访问
+      options:
+        - On / 已打开
+        - Off / 未打开
+        - Not sure / 不确定
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else / 其他
+      description: Skin name, whether AI was on, or a screen recording that shows no private text. 皮肤名称、是否开了 AI，或不含私人文字的录屏。
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you submit / 提交前
+      options:
+        - label: This report has no passwords, API keys, or private text I typed. 本报告不含密码、API Key，也不含我输入过的私人文字。
+          required: true

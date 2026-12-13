@@ -1,0 +1,21 @@
+Copyright © 2026 Qingyi Zhao. All rights reserved.
+
+The text and images in this repository are copyrighted by Qingyi Zhao.
+That includes the name 随握输入法 (Suiwo), the app icon, and the keyboard
+screenshots.
+
+This repository is a product showcase. It contains no source code and is
+not released under an open-source license. Nothing in it grants a license
+to copy the images or the product text into another product, a marketing
+page, or a training set.
+
+Linking to this repository, and to the product website
+https://suiwo.asyncotter.com, is welcome.
+
+The bundled Wubi 86 table derives from the open-source project rime-wubi
+(LGPL-3.0). The product site publishes the upstream file and the
+conversion materials that license asks for:
+
+https://suiwo.asyncotter.com/source/
+
+Those files are not redistributed here.

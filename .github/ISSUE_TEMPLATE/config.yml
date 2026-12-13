@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Product website / 产品网站
+    url: https://suiwo.asyncotter.com
+    about: Introduction, keyboard photos, and the current release status.
+  - name: User guide / 使用说明
+    url: https://suiwo.asyncotter.com/guide.html
+    about: Layouts, input methods, the lexicon, skins, and the AI assistant.
+  - name: Support / 支持
+    url: https://suiwo.asyncotter.com/support.html
+    about: How to enable the keyboard, common questions, and the published support email.

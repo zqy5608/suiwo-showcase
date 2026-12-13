@@ -1,0 +1,45 @@
+name: Feature request / 功能建议
+description: Something the keyboard should do. 希望键盘增加的能力。
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests are tracked here. The app source stays private, so a request does not need a patch.
+
+        功能建议记在这个仓库。应用源码不公开，不需要附带补丁。
+
+        Usage that is already documented: https://suiwo.asyncotter.com/guide.html
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do / 你想完成什么
+      description: The typing situation, in a sentence or two. 用一两句话说明打字时的场景。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change / 希望怎样
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 相关部分
+      multiple: true
+      options:
+        - Layout, fold, or grip / 布局、折叠或握持
+        - Pinyin / 拼音
+        - 9-key / 九宫格
+        - Handwriting / 手写
+        - Wubi / 五笔
+        - Lexicon / 词库
+        - Skins or key sounds / 皮肤或按键音
+        - AI assistant / AI 助手
+        - Something else / 其他
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else / 其他
+      description: iPhone model and iOS version, if the idea depends on them. 若和机型或系统有关，请写上。
